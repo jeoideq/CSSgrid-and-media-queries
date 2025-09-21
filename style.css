@@ -1,0 +1,22 @@
+body
+{
+    background:skyblue;
+    font-size:  40px;
+
+}
+
+.container
+{
+    display:grid;
+    grid-template-columns:auto auto auto auto;
+    
+
+}
+
+@media (max-width:500px)
+{
+  .text
+  {
+    color:bisque;
+  }
+}
